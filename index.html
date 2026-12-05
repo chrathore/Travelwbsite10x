@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust | Explore the World</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">Wander<span>lust.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#itineraries">Favourite Itineraries</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">Discover your next adventure</p>
+            <h1>Explore the World.<br>
+                <span>Make Memories.</span>
+            </h1>
+            <p class="hero-text">
+                Find beautiful destinations, inspiring journeys
+                and unforgettable travel experiences.
+            </p>
+
+            <a href="#itineraries" class="btn">Explore Itineraries</a>
+        </div>
+    </section>
+
+    <!-- Favourite Itineraries -->
+    <section class="itineraries section" id="itineraries">
+        <div class="section-heading">
+            <p class="eyebrow">Your next adventure awaits</p>
+            <h2>Favourite Itineraries</h2>
+            <p>Handpicked journeys for unforgettable experiences.</p>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                   placeholder="Search your favourite destination..."
+                   aria-label="Search destinations">
+            <button id="searchButton" class="btn">Search</button>
+        </div>
+
+        <div class="destination-grid" id="destinationGrid">
+
+            <!-- Destination 1 -->
+            <article class="destination-card" data-destination="bali indonesia">
+                <div class="card-image bali">
+                    <span class="tag">Popular</span>
+                    <button class="favourite" aria-label="Add Bali to favourites"
+                            aria-pressed="false">♡</button>
+                </div>
+                <div class="card-content">
+                    <p class="location">Indonesia</p>
+                    <h3>Bali Escape</h3>
+                    <p>5 Days · 4 Nights</p>
+                    <p class="description">
+                        Discover tropical beaches, lush rice terraces
+                        and beautiful sunsets.
+                    </p>
+                    <a href="#contact" class="card-link">Plan This Trip →</a>
+                </div>
+            </article>
+
+            <!-- Destination 2 -->
+            <article class="destination-card" data-destination="swiss alps switzerland">
+                <div class="card-image swiss">
+                    <span class="tag">Adventure</span>
+                    <button class="favourite" aria-label="Add Swiss Alps to favourites"
+                            aria-pressed="false">♡</button>
+                </div>
+                <div class="card-content">
+                    <p class="location">Switzerland</p>
+                    <h3>Swiss Alps Journey</h3>
+                    <p>7 Days · 6 Nights</p>
+                    <p class="description">
+                        Experience snow-covered mountains, scenic
+                        trains and charming villages.
+                    </p>
+                    <a href="#contact" class="card-link">Plan This Trip →</a>
+                </div>
+            </article>
+
+            <!-- Destination 3 -->
+            <article class="destination-card" data-destination="paris france">
+                <div class="card-image paris">
+                    <span class="tag">Romantic</span>
+                    <button class="favourite" aria-label="Add Paris to favourites"
+                            aria-pressed="false">♡</button>
+                </div>
+                <div class="card-content">
+                    <p class="location">France</p>
+                    <h3>Paris Getaway</h3>
+                    <p>4 Days · 3 Nights</p>
+                    <p class="description">
+                        Enjoy iconic landmarks, charming cafes
+                        and the magic of the City of Love.
+                    </p>
+                    <a href="#contact" class="card-link">Plan This Trip →</a>
+                </div>
+            </article>
+
+            <!-- Destination 4 -->
+            <article class="destination-card" data-destination="maldives">
+                <div class="card-image maldives">
+                    <span class="tag">Relaxation</span>
+                    <button class="favourite" aria-label="Add Maldives to favourites"
+                            aria-pressed="false">♡</button>
+                </div>
+                <div class="card-content">
+                    <p class="location">Maldives</p>
+                    <h3>Maldives Retreat</h3>
+                    <p>5 Days · 4 Nights</p>
+                    <p class="description">
+                        Relax in crystal-clear waters and enjoy
+                        peaceful island living.
+                    </p>
+                    <a href="#contact" class="card-link">Plan This Trip →</a>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="no-results" id="noResults" hidden>
+            No destinations found. Try another search.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="contact-content">
+            <p class="eyebrow">Let's plan your next journey</p>
+            <h2>Ready to Explore?</h2>
+            <p>
+                Have a destination in mind? Get in touch and let's
+                make your dream trip a reality.
+            </p>
+            <a href="mailto:hello@wanderlust.com" class="btn">
+                Contact Us
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#home" class="logo">Wander<span>lust.</span></a>
+                <p>Making every journey a beautiful memory.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#itineraries">Favourite Itineraries</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Get in Touch</h4>
+                <p>Email: hello@wanderlust.com</p>
+                <p>Phone: +91 98765 43210</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Wanderlust. All rights reserved.</p>
+            <p>Made with ♥ for travel lovers.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
